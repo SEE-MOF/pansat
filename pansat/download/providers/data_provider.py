@@ -121,6 +121,8 @@ def get_providers() -> List["DataProvider"]:
     #import pansat.download.providers.nasa_pps
     import pansat.download.providers.earthaccess
     import pansat.download.providers.ges_disc
+    #import pansat.download.providers.ges_disc
+    import pansat.download.providers.nasa_pps
     import pansat.download.providers.iowa_state
     import pansat.download.providers.goes_aws
     import pansat.download.providers.gk2a_aws
